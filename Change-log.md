@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### [1.0.1] - Upcoming Release (Date TBA)
 #### Added
- - The Changelog
+ - The Change log
  - Support for Multiple Themes
  - Settings Menu
  - Session Timer Functionality with Control Switch
@@ -19,12 +19,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Released]
 
-## [1.0.0] - 2019-09-20
-### Added
+### [1.0.0] - 2019-09-20
+#### Added
  - Created Extension
  - Added chat feature
  - Created Dark Mode Theme
-### Changed
+#### Changed
  - N/A
-### Removed
+#### Removed
  - N/A
