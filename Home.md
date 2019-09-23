@@ -1,4 +1,4 @@
-Welcome to the LoudCloud-Enhanced-Extension wiki!
+Welcome to the LoudCloud-Enhanced-Extension Wiki!
 Here, you can locate all documentation needed for the utilization and the further development of the extension.
 
 ## Table of Contents
