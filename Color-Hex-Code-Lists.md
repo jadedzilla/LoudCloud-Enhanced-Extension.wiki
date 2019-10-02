@@ -9,4 +9,5 @@ It is important to have consistency throughout the various planned themes, and t
 * Path List: #1d1e23
 * Path Selected: #50535e
 * Path Dropdown: #2d2f35
+
 ![colorhexlist](https://github.com/jadedkitty/LoudCloud-Enhanced-Extension/blob/master/wiki/darkhex.png)
