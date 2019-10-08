@@ -18,6 +18,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Released]
 
+### [1.1] - 2019-10-08
+#### Added
+ - Path navigation bar glitch fix
+#### Changed
+ - Finished dark mode theme
+ - Refactored code and cleaned up directories
+#### Removed
+ - N/A
+
 ### [1.0.0] - 2019-09-20
 #### Added
  - Created Extension
